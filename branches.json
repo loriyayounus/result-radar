@@ -1,0 +1,32 @@
+[
+  {
+    "id": "it",
+    "name": "Information Technology",
+    "students": 36,
+    "icon": "Monitor"
+  },
+  {
+    "id": "mechanical",
+    "name": "Mechanical Engineering",
+    "students": 0,
+    "icon": "Monitor"
+  },
+  {
+    "id": "electrical",
+    "name": "Electrical Engineering",
+    "students": 0,
+    "icon": "Monitor"
+  },
+  {
+    "id": "civil",
+    "name": "Civil Engineering",
+    "students": 0,
+    "icon": "Monitor"
+  },
+  {
+    "id": "entc",
+    "name": "Electronics & Telecommunication",
+    "students": 0,
+    "icon": "Monitor"
+  }
+]
